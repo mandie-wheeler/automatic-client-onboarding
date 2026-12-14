@@ -1,0 +1,24 @@
+{
+  "onboardingId": "demo-0001",
+  "submission": {
+    "businessName": "Bright Smile Family Dental (sample)",
+    "contactFirstName": "Alex",
+    "contactLastName": "Sample",
+    "contactEmail": "alex@example.com",
+    "phone": "+1 555 010 0199",
+    "addressLine": "100 Example Street",
+    "city": "Springfield",
+    "region": "IL",
+    "postalCode": "62701",
+    "country": "US",
+    "website": "https://example.com",
+    "subdomain": "brightsmile",
+    "brandColour": "#22878d",
+    "logoUrl": "https://example.com/logo.png",
+    "timezone": "America/Chicago",
+    "staff": [
+      { "firstName": "Jordan", "lastName": "Sample", "email": "jordan@example.com" },
+      { "firstName": "Casey", "lastName": "Sample", "email": "casey@example.com" }
+    ]
+  }
+}
