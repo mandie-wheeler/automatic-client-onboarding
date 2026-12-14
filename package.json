@@ -1,0 +1,15 @@
+{
+  "name": "automatic-client-onboarding",
+  "version": "1.0.0",
+  "description": "Payment in, client account built, branded, staffed and trained, with no one copying details between systems.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mandie Wheeler (https://optimaloperations.ie)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node scripts/demo.js",
+    "test": "node --test"
+  }
+}
